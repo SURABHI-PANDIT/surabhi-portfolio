@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Surabhi Pandit — Computer Engineering Portfolio</title>
+  <meta
+    name="description"
+    content="Computer Engineering student portfolio featuring skills, projects, achievements, certifications, education, and experience."
+  />
+
+  <!-- Fonts (falls back cleanly to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&family=Red+Hat+Text:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Apply saved theme early to prevent flicker -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('portfolio-theme');
+      if (saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR
+       Update the brand name and links below as needed.
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html#home" class="brand">Surabhi Pandit</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="#achievements" class="nav-link">Achievements</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#experience" class="nav-link">Experience</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          aria-label="Switch to dark theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-contact-btn">Contact</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="mobile-contact-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HOME / HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero">
+      <div class="container hero-layout">
+        <div class="avatar-wrap">
+          <img
+            src="assets/pro photo2.jpeg"
+            alt="Surabhi Pandit portrait"
+            class="avatar"
+          />
+        </div>
+
+        <div class="hero-content">
+          <h1>Surabhi Pandit</h1>
+          <p class="hero-role">
+            Computer Engineering Student | Software Development | Exploring AI & Innovation
+          </p>
+          <p class="hero-bio">
+            I am a Computer Engineering student interested in software development and artificial intelligence. I enjoy exploring new technologies, working on small projects, learning through practical experiences and improving my problem-solving skills. I am looking forward to gaining industry exposure, learning from new experiences and growing as a developer.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">
+              View Projects
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/surabhi-pandit/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn
+            </a>
+            <a
+              href="https://github.com/SURABHI-PANDIT"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         ABOUT SECTION
+         ========================================================= -->
+    <section id="about" class="section">
+      <div class="container split-layout">
+        <h2 class="section-title">About</h2>
+
+        <div class="stack">
+          <p class="body-text">
+            I have an interest in software development and artificial intelligence, particularly in exploring emerging technologies and their practical applications. I enjoy experimenting with new tools, learning workflow automation and applying my knowledge through hands-on projects. Working on collaborative projects and participating in hackathons and technical meetups have helped me gain exposure to different perspectives and approaches to problem-solving. I am continuously working to expand my technical knowledge, strengthen my reasoning abilities and explore new possibilities in technology.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         EDUCATION SECTION
+         Duplicate the .card article to add another degree/school.
+         ========================================================= -->
+    <section id="education" class="section">
+      <div class="container split-layout">
+        <h2 class="section-title">Education</h2>
+
+        <div class="stack">
+          <article class="card">
+            <div class="card-header-row">
+              <h3>B.Tech in Computer Engineering</h3>
+              <span class="meta">Expected Graduation: 2028</span>
+            </div>
+            <p class="card-subtitle">Manoharbhai Patel Institute of Engineering and Technology, Shahapur, Bhandara, Maharastra</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SKILLS SECTION
+         To add a skill, duplicate any <span class="tag"> line.
+         To add a category, duplicate an <article class="card">.
+         ========================================================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-intro">
+            Core technical competencies, tools, and collaborative skills developed through coursework and hands-on projects.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h3>Programming and Development</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>AI and Emerging Technologies</h3>
+            <div class="tag-list">
+              <span class="tag">Generative AI</span>
+              <span class="tag">AI-assisted Application Development</span>
+              <span class="tag">AI Workflows and Automation</span>
+              <span class="tag">Prompt Design</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Tools and Platforms</h3>
+            <div class="tag-list">
+              <span class="tag">Visual Studio Code</span>
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">Figma</span>
+              <span class="tag">n8n</span>
+              <span class="tag">Google AI Studio</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3>Professional Skills</h3>
+            <div class="tag-list">
+              <span class="tag">Communication</span>
+              <span class="tag">Collaboration</span>
+              <span class="tag">Teamwork</span>
+              <span class="tag">Analytical Thinking</span>
+              <span class="tag">Problem Analysis</span>
+              <span class="tag">Adaptability and Continuous Learning</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS PREVIEW SECTION
+         Shows two featured projects. Full list is on projects.html.
+         Duplicate any .project-card to feature another project here.
+         ========================================================= -->
+    
+<section id="projects" class="section">
+  <div class="container">
+    <div class="section-head-row">
+      <div class="section-head">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">
+          A selection of projects reflecting my interests in software development,
+          artificial intelligence and practical web applications.
+        </p>
+      </div>
+
+      <a href="projects.html" class="text-link">
+        View All Projects <span aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="grid-2">
+
+      <!-- Featured Project 1 -->
+      <article class="card project-card">
+        <div class="card-header-row">
+          <span class="meta">AI &amp; Application Development</span>
+        </div>
+
+        <h3>AI-Assisted Accessible Learning Portal</h3>
+
+        <p class="card-text">
+          An AI-assisted learning platform designed to make educational
+          content more accessible through simplified explanations and
+          interactive learning support. Developed as a practical project
+          exploring AI integration and accessible learning experiences.
+        </p>
+
+        <div class="tag-list">
+          <span class="tag">AI Integration</span>
+          <span class="tag">Web Development</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Expo</span>
+        </div>
+
+        <div class="card-links">
+          <a href="#" class="card-link">
+            Project Details
+          </a>
+        </div>
+      </article>
+
+      <!-- Featured Project 2 -->
+      <article class="card project-card">
+        <div class="card-header-row">
+          <span class="meta">Frontend Development</span>
+        </div>
+
+        <h3>Quick Basket – Grocery Shopping Frontend</h3>
+
+        <p class="card-text">
+          A grocery shopping frontend inspired by quick-commerce platforms,
+          featuring a product-focused interface and an organised shopping
+          experience. Developed to practise frontend development and
+          user interface design.
+        </p>
+
+        <div class="tag-list">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Frontend Development</span>
+        </div>
+
+        <div class="card-links">
+          <a href="#" class="card-link">
+            Project Details
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- =========================================================
+         ACHIEVEMENTS SECTION
+         Sample placeholders — replace with your own achievements.
+         ========================================================= -->
+    
+<section id="achievements" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="section-title">Achievements</h2>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h3 class="card-group-title">Academic Achievements</h3>
+        <ul class="clean-list">
+          <li>
+            <strong>Inter-College Quiz Competition</strong>
+            <span class="meta">Inter-College Competition</span>
+            <p class="card-text">
+              Achieved first place as part of a winning team in an
+              inter-college quiz competition.
+            </p>
+          </li>
+
+          <li>
+            <strong>College AI Poster Competition</strong>
+            <span class="meta">Academic Event</span>
+            <p class="card-text">
+              Participated in a college-level AI poster competition,
+              presenting ideas related to Artificial Intelligence.
+            </p>
+          </li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3 class="card-group-title">Technical Events &amp; Training</h3>
+        <ul class="clean-list">
+          <li>
+            <strong>OpenAI Academy × NxtWave Buildathon</strong>
+            <span class="meta">State-Level Buildathon</span>
+            <p class="card-text">
+              Qualified for the state-level buildathon organized
+              through OpenAI Academy and NxtWave.
+            </p>
+          </li>
+
+          <li>
+            <strong>AI Workflow Automation Workshop</strong>
+            <span class="meta">NxtWave Academy</span>
+            <p class="card-text">
+              Explored AI agents, workflow automation and practical
+              applications of AI-powered tools.
+            </p>
+          </li>
+
+          <li>
+            <strong>10x Full-Stack Development with AI Tools</strong>
+            <span class="meta">Codegraph Solutions</span>
+            <p class="card-text">
+              Completed a guided technical learning programme
+              focused on full-stack development with AI tools.
+            </p>
+          </li>
+
+          <li>
+            <strong>Short-Term Internship</strong>
+            <span class="meta">iBase Electrosoft LLP · 7 Days</span>
+            <p class="card-text">
+              Gained introductory exposure to a professional
+              technical learning environment through a short-term
+              internship.
+            </p>
+          </li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+    <!-- =========================================================
+         EXPERIENCE SECTION
+         Duplicate the .card article to add another role.
+         ========================================================= -->
+    <section id="experience" class="section">
+      <div class="container split-layout">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="stack">
+            <article class="card">
+              <div class="card-header-row">
+                <h3>Software Development Intern</h3>
+                <span class="meta">Dec 2026 – Present</span>
+              </div>
+
+              <p class="card-subtitle accent-text">
+                The Entrepreneurship Network (TEN) &middot; Remote
+              </p>
+
+              <p class="card-text">
+                Currently pursuing a 3-month Software Development Internship,
+                gaining practical exposure to website development and software
+                development practices through guided learning and assigned tasks.
+              </p>
+
+              <ul class="bullet-list">
+                <li>Working on portfolio website design and development as part of the initial internship assignment.</li>
+                <li>Exploring frontend development concepts and practical website-building techniques.</li>
+                <li>Developing technical skills through mentor guidance and hands-on learning activities.</li>
+              </ul>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CERTIFICATIONS SECTION
+         Compact cards: duplicate any .cert-card block to add more.
+         Include date and credential link only when available.
+         ========================================================= -->
+   
+    <!-- =========================================================
+         CONTACT SECTION
+         Replace the sample email, phone, and social links below.
+         ========================================================= -->
+    <section id="contact" class="section section-last">
+      <div class="container">
+        <div class="card contact-card">
+          <div class="contact-layout">
+            <div class="contact-intro">
+              <h2 class="section-title">Contact</h2>
+              <p class="card-text">
+                Open to software development internships and entry-level opportunities. Reach out directly via email, phone, LinkedIn, or GitHub.
+              </p>
+              <button
+                type="button"
+                id="toggle-message-form"
+                class="btn btn-primary btn-sm"
+                aria-expanded="false"
+                aria-controls="contact-form-panel"
+              >
+                Send a Message
+              </button>
+            </div>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <a href="mailto:
+                
+                surabhipandit706@gmail.com" class="contact-link" id="email-value">
+                  surabhipandit706@gmail.com
+                </a>
+                <button type="button" id="copy-email-btn" class="copy-btn" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+              <a href="tel:+918793582389" class="contact-link tabular">
+                +91 8793582389
+              </a>
+              <div class="contact-socials">
+                <a href="https://www.linkedin.com/in/surabhi-pandit/" target="_blank" rel="noopener noreferrer" class="card-link">LinkedIn</a>
+                <a href="https://github.com/SURABHI-PANDIT" target="_blank" rel="noopener noreferrer" class="card-link">GitHub</a>
+                <a href="projects.html" class="card-link">Projects</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Optional client-side message form (no backend connected) -->
+          <div id="contact-form-panel" class="contact-form-panel" hidden>
+            <form id="contact-form" class="contact-form">
+              <label class="field">
+                <span>Your Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label class="field">
+                <span>Your Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+              <label class="field field-full">
+                <span>Message</span>
+                <textarea name="message" rows="3" placeholder="Share details about a role, internship, or collaboration." required></textarea>
+              </label>
+              <div class="field-full form-actions">
+                <button type="submit" class="btn btn-primary btn-sm">Draft Message</button>
+              </div>
+            </form>
+            <p id="form-status" class="form-status" role="status" hidden></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span>Surabhi Pandit. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="mailto:surabhipandit706@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/surabhi-pandit/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/SURABHI-PANDIT" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

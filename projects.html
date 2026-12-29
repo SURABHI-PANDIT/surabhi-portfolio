@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Surabhi Pandit</title>
+  <meta
+    name="description"
+    content="Selected computer engineering projects covering full-stack development, AI workflows, and scheduling systems."
+  />
+
+  <!-- Fonts (falls back cleanly to system fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Red+Hat+Mono:wght@400;500&family=Red+Hat+Text:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Apply saved theme early to prevent flicker -->
+  <script>
+    (function () {
+      var saved = localStorage.getItem('portfolio-theme');
+      if (saved === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION BAR (matches index.html)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html#home" class="brand">Surabhi Pandit</a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#skills" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link active" aria-current="page">Projects</a>
+        <a href="index.html#achievements" class="nav-link">Achievements</a>
+        <a href="index.html#certifications" class="nav-link">Certifications</a>
+        <a href="index.html#education" class="nav-link">Education</a>
+        <a href="index.html#experience" class="nav-link">Experience</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          aria-label="Switch to dark theme"
+          title="Toggle light/dark theme"
+        >
+          <svg class="icon-moon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z" />
+          </svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+        </button>
+
+        <a href="index.html#contact" class="btn btn-primary btn-sm nav-contact-btn">Contact</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" hidden>
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="index.html#achievements">Achievements</a>
+      <a href="index.html#certifications">Certifications</a>
+      <a href="index.html#education">Education</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact" class="mobile-contact-link">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <div class="container">
+        <a href="index.html" class="back-link">
+          <span aria-hidden="true">&larr;</span> Back to Home
+        </a>
+        <h1>Projects</h1>
+        <p class="section-intro">
+          A collection of projects and practical explorations across software development, artificial intelligence and emerging technologies.
+        </p>
+
+        <!-- Simple Category Filter -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="frontend">Frontend Development</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI &amp; Application Development</button>
+          <button type="button" class="filter-btn" data-filter="team">Team &amp; Hackathon Projects</button>
+          <button type="button" class="filter-btn" data-filter="automation">Learning &amp; Automation</button>
+        </div>
+        <p id="project-count" class="meta count-label">Showing 5 projects</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PROJECTS GRID
+         To add a new project, duplicate one <article> block below
+         and update data-category ("full-stack", "ai", or "systems").
+         Add a "Live Demo" <a> link only when the project is deployed.
+         ========================================================= -->
+    <section class="section section-last">
+      <div class="container">
+        
+<div class="grid-2" id="projects-grid">
+
+  <!-- Project 1: AI-Assisted Accessible Learning Portal -->
+  <article class="card project-card" data-category="ai">
+    <div class="card-header-row">
+      <span class="meta">AI &amp; Application Development</span>
+    </div>
+    <h2>AI-Assisted Accessible Learning Portal</h2>
+    <p class="card-text">
+      An AI-assisted learning platform focused on making educational
+      content more accessible. The project explores AI integration,
+      interactive learning support and features designed to improve
+      the learning experience.
+    </p>
+    <div class="tag-list">
+      <span class="tag">Artificial Intelligence</span>
+      <span class="tag">Groq API</span>
+      <span class="tag">Expo</span>
+      <span class="tag">Web Development</span>
+    </div>
+  </article>
+
+  <!-- Project 2: Quick Basket -->
+  <article class="card project-card" data-category="frontend">
+    <div class="card-header-row">
+      <span class="meta">Frontend Development</span>
+    </div>
+    <h2>Quick Basket – Grocery Shopping Frontend</h2>
+    <p class="card-text">
+      A grocery shopping frontend inspired by quick-commerce
+      platforms such as Blinkit. Developed with a focus on
+      product presentation, user interface design and creating
+      a convenient online shopping experience.
+    </p>
+    <div class="tag-list">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Frontend Development</span>
+    </div>
+  </article>
+
+  <!-- Project 3: CityMind AI -->
+  <article class="card project-card" data-category="team">
+    <div class="card-header-row">
+      <span class="meta">Hackathon &middot; Team Project</span>
+    </div>
+    <h2>CityMind AI – Smart City Management Platform</h2>
+    <p class="card-text">
+      A team-based hackathon project exploring AI-driven
+      approaches to smart city management. The concept focuses
+      on using technology to address urban challenges and
+      improve civic management.
+    </p>
+    <div class="tag-list">
+      <span class="tag">Artificial Intelligence</span>
+      <span class="tag">Smart City</span>
+      <span class="tag">Team Collaboration</span>
+      <span class="tag">Hackathon</span>
+    </div>
+  </article>
+
+  <!-- Project 4: Studyaar -->
+  <article class="card project-card" data-category="frontend">
+    <div class="card-header-row">
+      <span class="meta">Student Support &amp; Learning</span>
+    </div>
+    <h2>Studyaar – Student Support &amp; Learning Platform</h2>
+    <p class="card-text">
+      A student-focused platform concept designed to support
+      learning and academic needs through a centralised
+      digital experience.
+    </p>
+    <div class="tag-list">
+      <span class="tag">Student Support</span>
+      <span class="tag">Learning Platform</span>
+      <span class="tag">Web Application</span>
+    </div>
+  </article>
+
+  <!-- Project 5: AI Workflow Automation -->
+  <article class="card project-card" data-category="automation">
+    <div class="card-header-row">
+      <span class="meta">AI &amp; Workflow Automation</span>
+    </div>
+    <h2>AI Workflow Automation</h2>
+    <p class="card-text">
+      A practical exploration of workflow automation using
+      automation platforms and AI-powered tools. The work
+      involves experimenting with automated processes,
+      integrations and AI-assisted workflows.
+    </p>
+    <div class="tag-list">
+      <span class="tag">Make.com</span>
+      <span class="tag">AI Agents</span>
+      <span class="tag">Workflow Automation</span>
+      <span class="tag">API Integration</span>
+    </div>
+  </article>
+
+</div>
+
+
+        <p id="no-projects-msg" class="empty-msg" hidden>
+          No projects match this category yet.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Surabhi Pandit. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="mailto:surabhipandit706@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/surabhi-pandit/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/SURABHI-PANDIT" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
