@@ -1,20 +1,38 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Surabhi Pandit — Portfolio
 
-# Run and deploy your AI Studio app
+A static personal portfolio website built with HTML, CSS, and JavaScript. Vite provides the local development server and production build for the home page and projects page.
 
-This contains everything you need to run your app locally.
+## Pages and files
 
-View your app in AI Studio: https://ai.studio/apps/4cf35446-9bca-4d2b-b704-653602f70ca7
+- `index.html` — portfolio home page
+- `projects.html` — project listings
+- `style.css` — shared responsive styles and themes
+- `script.js` — navigation, theme toggle, project filters, and contact controls
+- `assets/` — portfolio images
 
-## Run Locally
+## Run locally
 
-**Prerequisites:**  Node.js
+**Prerequisite:** Node.js and npm
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Vite prints the local development URL when the server starts.
+
+## Production build
+
+```bash
+npm run build
+```
+
+The production files are written to `dist/`. Preview them locally with:
+
+```bash
+npm run preview
+```
+
+## Deploy on Vercel
+
+Import the GitHub repository into Vercel. Use the Vite framework preset, `npm run build` as the build command, and `dist` as the output directory. This portfolio is static and does not require environment variables or a server API.
